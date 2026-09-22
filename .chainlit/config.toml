@@ -1,0 +1,98 @@
+[project]
+# Whether to enable telemetry (default: true). No personal data is collected.
+enable_telemetry = false
+
+# List of environment variables to be provided by each user to use the app.
+user_env = []
+
+# Duration (in seconds) during which the session is saved when the connection is lost
+session_timeout = 3600
+
+# Enable third parties caching (e.g. LangChain cache)
+cache = false
+
+# Authorized origins
+allow_origins = ["*"]
+
+# Follow symlink for asset mount (see https://github.com/Chainlit/chainlit/issues/317)
+# follow_symlink = false
+
+[features]
+# Spontaneous opening of the prompt playground
+prompt_playground = false
+
+# Enable multi-modal (image/file) support
+multi_modal = false
+
+# Authorize users to spontaneously send audio messages
+[features.spontaneous_file_upload]
+enabled = false
+
+# Enable latex rendering
+latex = true
+
+# Show the prompt step in the UI
+unsafe_allow_html = false
+
+# Automatically tag threads with the current chat profile (if chat profiles are used)
+# auto_tag_thread = true
+
+# Allow user to edit their own messages
+edit_message = false
+
+[UI]
+# Name of the assistant.
+name = "RepoChat"
+
+# Description of the assistant. This is used for SEO.
+description = "Chat with your GitLab repositories using AI"
+
+# Large size content are by default collapsed for a cleaner ui
+default_collapse_content = true
+
+# Hide the chain of thought details by default
+hide_cot = false
+
+# Link to your github repo. This will add a github button in the UI.
+github = ""
+
+# Specify a CSS file to apply your own styles
+# custom_css = "/public/test.css"
+
+# Specify a JS file to apply your own scripts
+# custom_js = "/public/test.js"
+
+# Specify a custom font url
+# custom_font = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+
+# Specify a custom build directory for the UI
+# custom_build = "./public/build"
+
+# Override default MUI light theme. (Check theme.ts)
+[UI.theme]
+    default = "dark"
+    #layout = "wide"
+    #font_family = "Inter, sans-serif"
+
+# Override default MUI light theme. (Check theme.ts)
+[UI.theme.light]
+    background = "#fafafa"
+    paper = "#ffffff"
+
+    [UI.theme.light.primary]
+        main = "#6366f1"
+        dark = "#4f46e5"
+        light = "#818cf8"
+
+# Override default MUI dark theme. (Check theme.ts)
+[UI.theme.dark]
+    background = "#1a1a2e"
+    paper = "#16213e"
+
+    [UI.theme.dark.primary]
+        main = "#818cf8"
+        dark = "#6366f1"
+        light = "#a5b4fc"
+
+[meta]
+generated_by = "1.0.0"
